@@ -112,8 +112,16 @@ def event_text(event: dict) -> str:
     return f"{event.get('summary') or ''} {event.get('description') or ''}".lower()
 
 
+def is_ignored_task(event: dict) -> bool:
+    """Wekelijkse klus, geen shift. Bv. AANMAKEN GAMES_EXPORTS_DAZN."""
+    text = event_text(event).replace("_", " ").replace("-", " ")
+    return "games" in text and "export" in text
+
+
 def is_work(event: dict) -> bool:
     if event.get("status") == "cancelled":
+        return False
+    if is_ignored_task(event):
         return False
     text = event_text(event)
     if "teammeeting" in text:
