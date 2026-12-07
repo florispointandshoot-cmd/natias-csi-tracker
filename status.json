@@ -1,70 +1,6 @@
 {
-  "updated": "2026-12-03T16:44:20+01:00",
+  "updated": "2026-12-07T17:55:50+01:00",
   "days": [
-    {
-      "date": "2026-12-03",
-      "weekday": "Do",
-      "datum": "03/12",
-      "month": "december",
-      "year": 2026,
-      "available": false,
-      "shifts": [
-        {
-          "city": "Brussel",
-          "uren": "15u00-23u30",
-          "start": "2026-12-03T15:00:00+01:00",
-          "end": "2026-12-03T23:30:00+01:00"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "weekday": "Vr",
-      "datum": "04/12",
-      "month": "december",
-      "year": 2026,
-      "available": false,
-      "shifts": [
-        {
-          "city": "Brussel",
-          "uren": "10u00-18u00",
-          "start": "2026-12-04T10:00:00+01:00",
-          "end": "2026-12-04T18:00:00+01:00"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "weekday": "Za",
-      "datum": "05/12",
-      "month": "december",
-      "year": 2026,
-      "available": false,
-      "shifts": [
-        {
-          "city": "Antwerpen",
-          "uren": "14u00-19u00",
-          "start": "2026-12-05T14:00:00+01:00",
-          "end": "2026-12-05T19:00:00+01:00"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "weekday": "Zo",
-      "datum": "06/12",
-      "month": "december",
-      "year": 2026,
-      "available": false,
-      "shifts": [
-        {
-          "city": "Brussel",
-          "uren": "15u30-00u15",
-          "start": "2026-12-06T15:30:00+01:00",
-          "end": "2026-12-07T00:15:00+01:00"
-        }
-      ]
-    },
     {
       "date": "2026-12-07",
       "weekday": "Ma",
@@ -314,9 +250,9 @@
       "shifts": [
         {
           "city": "Brussel",
-          "uren": "15u00-23u30",
-          "start": "2026-12-22T15:00:00+01:00",
-          "end": "2026-12-22T23:30:00+01:00"
+          "uren": "15u30-00u15",
+          "start": "2026-12-22T15:30:00+01:00",
+          "end": "2026-12-23T00:15:00+01:00"
         }
       ]
     },
